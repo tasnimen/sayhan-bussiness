@@ -112,6 +112,7 @@ function Header({ brand, navLinks, cta }) {
                     <span className="ml-3">-&gt;</span>
                 </a>
             </div>
+
             <div className={`${mobileOpen ? 'block' : 'hidden'} absolute top-full left-2 border-t border-slate-100 bg-white/95 shadow-lg lg:hidden rounded-b-lg`}>
                 <nav className="max-w-64 space-y-2 px-5 py-4">
                     {navLinks.map((link) => (
